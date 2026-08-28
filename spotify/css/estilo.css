@@ -1,0 +1,67 @@
+html, body {
+    overflow-x: hidden;
+}
+
+body {
+    background: url(../imagens/capa.png),
+    url(../imagens/ruido.png),
+    linear-gradient(50deg, #fe4067, #7b26f1);
+    background-attachment: fixed;
+}
+
+.navbar-custom .nav-link {
+    color: white;
+}
+
+.navbar-custom .nav-link:hover {
+    color: #8cf0e1;
+}
+
+.btn-custom {
+    text-transform: uppercase;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+}
+
+.btn-roxo {
+    background-color: #7825f8;
+}
+
+.btn-roxo:hover {
+    background-color: #6606e1;
+    color: white;
+}
+
+.destaque {
+    font-size: clamp(2rem, 10vw, 4rem);
+    font-weight: 600;
+}
+
+#recursos {
+    color: white;
+}
+
+#serviços h1, h3 {
+    color: #6606e1;
+}
+
+#recursos h1 {
+    font-weight: 600;
+}
+
+#recursos h3 {
+    color: #8cf0e1;
+}
+
+.rotacionado {
+    transform: rotate(30deg);
+    padding-left: 50px;
+}
+
+@media (max-width: 991px) {
+    .rotacionado {
+        transform: none;
+        padding-left: 30px;
+    }
+}
